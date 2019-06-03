@@ -1,1 +1,3 @@
-Welcome to the oauth2-rbtv wiki!
+# oauth2-rbtv Wiki!
+
+See sidebar menu for topics.
