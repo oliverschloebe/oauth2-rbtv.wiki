@@ -1,7 +1,6 @@
+Send a non-authenticated API request to public endpoints of the RBTV API; it returns an object conforming to `Psr\Http\Message\RequestInterface`.
+
 ```php
-// Send a non-authenticated API request to public endpoints
-// of the RBTV API; it returns an object conforming
-// to Psr\Http\Message\RequestInterface.
 $blogParams = [ 'limit' => 10 ];
 $blogRequest = $rbtvProvider->getRequest(
 	'GET',
