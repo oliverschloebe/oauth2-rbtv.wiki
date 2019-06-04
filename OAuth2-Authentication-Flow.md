@@ -3,6 +3,8 @@
 ```php
 require_once __DIR__ . '/vendor/autoload.php';
 
+//session_start(); // optional, depending on your used data store
+
 $rbtvProvider = new \OliverSchloebe\OAuth2\Client\Provider\Rbtv([
 	'clientId'	=> 'yourId',          // The client ID of your RBTV app
 	'clientSecret'	=> 'yourSecret',      // The client password of your RBTV app
